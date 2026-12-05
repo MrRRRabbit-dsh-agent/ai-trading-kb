@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme:light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Harris《Trading and Exchanges》· AI 交易知识库</title>
+<style>
+:root{
+  --bg:#0d1117; --bg2:#131a23; --bg3:#1a2430; --line:#243040;
+  --fg:#dbe4ee; --fg2:#93a4b8; --fg3:#61748a;
+  --accent:#e8b44a; --accent2:#43c8b4; --warn:#e06c75;
+  --chip:#1d2836; --mark:#4a3a12; --mark-fg:#ffd479;
+  --shadow:0 8px 24px rgba(0,0,0,.45);
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+}
+[data-theme=light]{
+  --bg:#fbf9f5; --bg2:#ffffff; --bg3:#f1eee7; --line:#e2ddd2;
+  --fg:#1d2530; --fg2:#5a6878; --fg3:#8a97a6;
+  --accent:#a8710f; --accent2:#0f8a7c; --warn:#b3343c;
+  --chip:#efeae0; --mark:#ffe9a8; --mark-fg:#7a5200;
+  --shadow:0 6px 20px rgba(60,50,30,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  background:var(--bg); color:var(--fg); font-family:var(--sans);
+  font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased;
+  display:flex; flex-direction:column; height:100vh; overflow:hidden;
+}
+a{color:var(--accent2); text-decoration:none}
+a:hover{text-decoration:underline}
+mark{background:var(--mark); color:var(--mark-fg); border-radius:3px; padding:0 1px}
+
+/* ---------- header ---------- */
+header{
+  flex:0 0 auto; display:flex; align-items:center; gap:10px;
+  padding:10px 16px; background:var(--bg2); border-bottom:1px solid var(--line);
+  z-index:30; padding-top:max(10px,env(safe-area-inset-top));
+}
+.brand{font-weight:600; letter-spacing:.2px; white-space:nowrap; color:var(--fg)}
+.brand b{color:var(--accent)}
+.brand small{color:var(--fg3); font-weight:400; font-size:12px; margin-left:6px}
+.search{flex:1; position:relative; max-width:520px}
+.search input{
+  width:100%; padding:8px 12px 8px 32px; border-radius:8px; border:1px solid var(--line);
+  background:var(--bg3); color:var(--fg); font-size:14px; font-family:var(--sans); outline:none;
+}
+.search input:focus{border-color:var(--accent2)}
+.search::before{content:"⌕"; position:absolute; left:10px; top:6px; color:var(--fg3); font-size:16px}
+.icon{
+  border:1px solid var(--line); background:var(--bg3); color:var(--fg2);
+  width:36px; height:36px; border-radius:8px; cursor:pointer; font-size:15px; flex:0 0 auto;
+}
+.icon:hover{color:var(--fg); border-color:var(--fg3)}
+#menu{display:none}
+
+/* ---------- layout ---------- */
+.app{flex:1; display:flex; min-height:0}
+aside{
+  flex:0 0 292px; width:292px; background:var(--bg2); border-right:1px solid var(--line);
+  overflow-y:auto; padding:14px 10px 60px; overscroll-behavior:contain;
+}
+nav.group{margin-bottom:4px}
+nav .bklabel{
+  padding:18px 10px 4px; border-top:1px solid var(--line); margin-top:8px;
+  display:flex; flex-direction:column; gap:2px;
+}
+nav .bklabel:first-child{border-top:none; margin-top:0}
+nav .bklabel b{font-size:11.5px; letter-spacing:.1em; color:var(--accent); text-transform:uppercase}
+nav .bklabel span{font-size:11px; color:var(--fg3); letter-spacing:.02em}
+hr.soft{border:none; border-top:1px dashed var(--line); margin:34px 0}
+nav .glabel{
+  font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--fg3);
+  padding:14px 10px 6px; font-weight:600;
+}
+nav a.item{
+  display:flex; gap:8px; align-items:baseline; padding:6px 10px; border-radius:7px;
+  color:var(--fg2); font-size:14px; line-height:1.5; text-decoration:none;
+}
+nav a.item:hover{background:var(--bg3); color:var(--fg)}
+nav a.item.on{background:var(--chip); color:var(--fg); box-shadow:inset 2px 0 0 var(--accent)}
+nav a.item .num{font-family:var(--mono); font-size:11px; color:var(--fg3); min-width:20px}
+nav a.item.on .num{color:var(--accent)}
+nav a.item .tt{flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+nav a.item .cc{font-size:11px; color:var(--fg3); font-family:var(--mono)}
+
+main{flex:1; min-width:0; overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; scroll-behavior:smooth}
+.wrap{max-width:820px; margin:0 auto; padding:28px 28px 120px}
+
+/* ---------- typography ---------- */
+h1{font-size:26px; line-height:1.45; margin:0 0 6px; letter-spacing:-.2px}
+h2{font-size:19px; margin:36px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line)}
+h3{font-size:16px; margin:24px 0 8px; color:var(--accent)}
+h4{font-size:15px; margin:18px 0 6px; color:var(--fg2)}
+p{margin:10px 0}
+ul,ol{margin:10px 0; padding-left:22px}
+li{margin:4px 0}
+strong{color:var(--fg); font-weight:600}
+em{font-style:normal; color:var(--accent2)}
+hr{border:0; border-top:1px dashed var(--line); margin:28px 0}
+blockquote{
+  margin:14px 0; padding:10px 14px; border-left:3px solid var(--accent);
+  background:var(--bg3); border-radius:0 8px 8px 0; color:var(--fg2); font-size:14.5px;
+}
+blockquote p{margin:4px 0}
+code{
+  font-family:var(--mono); font-size:.88em; background:var(--bg3);
+  padding:2px 5px; border-radius:4px; color:var(--accent2); border:1px solid var(--line);
+}
+pre{max-width:100%; overflow-x:auto; background:var(--bg3); border:1px solid var(--line); border-radius:8px; padding:12px 14px; overflow-x:auto}
+pre code{background:none; border:0; padding:0; color:var(--fg); font-size:13px; line-height:1.65}
+.tw{overflow-x:auto; margin:14px 0; border:1px solid var(--line); border-radius:8px}
+.tw.gloss table{min-width:660px}
+.tw.gloss th:nth-child(1),.tw.gloss td:nth-child(1){min-width:230px}
+.tw.gloss th:nth-child(2),.tw.gloss td:nth-child(2){min-width:170px}
+.tw.gloss td:nth-child(4),.tw.gloss td:nth-child(5){white-space:nowrap}
+table{border-collapse:collapse; width:100%; font-size:14px}
+th,td{padding:8px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--bg3); color:var(--fg2); font-weight:600; font-size:12.5px; letter-spacing:.03em; white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--bg3)}
+
+/* ---------- 结构化块（VISUAL_SPEC.md）----------
+   目的：把"读一段话"换成"扫一张表/一条链"。每块都有中文标签，
+   读者不必先读正文就知道该块回答什么问题。 */
+.lb{
+  display:inline-block; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
+  font-family:var(--mono); color:var(--accent); background:var(--chip);
+  border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);
+  padding:2px 8px; border-radius:20px; margin-bottom:10px;
+}
+.chkt{font-size:12.5px; font-weight:600; color:var(--fg2); letter-spacing:.04em; margin-bottom:8px}
+
+.lead{
+  border:1px solid color-mix(in srgb,var(--accent) 28%,var(--line));
+  background:color-mix(in srgb,var(--accent) 7%,var(--bg2));
+  border-left:3px solid var(--accent); border-radius:0 10px 10px 0;
+  padding:14px 18px; margin:16px 0 6px;
+}
+.lead p{margin:6px 0; font-size:15.5px; line-height:1.72; color:var(--fg)}
+.lead p:first-child{font-weight:600}
+
+.chk{background:var(--bg2); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin:16px 0}
+.chk ul{list-style:none; padding:0; margin:0}
+.chk li{display:flex; gap:10px; align-items:flex-start; padding:5px 0; font-size:14px; line-height:1.6}
+.chk li + li{border-top:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.chk .box{
+  flex:0 0 14px; height:14px; margin-top:4px; border-radius:3px;
+  border:1.5px solid color-mix(in srgb,var(--accent) 55%,var(--line)); background:var(--bg3);
+}
+
+.dt .tw{border-color:color-mix(in srgb,var(--accent) 30%,var(--line))}
+.dt table{min-width:560px}
+.dt td:first-child{font-weight:600; color:var(--fg); white-space:nowrap}
+.dt th:first-child{background:color-mix(in srgb,var(--accent) 12%,var(--bg3))}
+
+.pt table{font-size:13.5px}
+.pt td:not(:first-child){font-family:var(--mono); font-size:12.8px}
+.pt td:nth-child(3),.pt td:nth-child(4){color:var(--accent2)}
+
+.trap{border:1px solid color-mix(in srgb,#e0574a 25%,var(--line)); border-radius:10px; padding:12px 14px; margin:16px 0}
+.trap .lb{color:#e0574a; border-color:color-mix(in srgb,#e0574a 40%,transparent)}
+.trap table{min-width:520px}
+.trap td:first-child{color:var(--fg3); text-decoration:line-through; text-decoration-color:color-mix(in srgb,#e0574a 55%,transparent)}
+.trap td:last-child{color:var(--accent2)}
+
+.ev .tw{border-left:3px solid var(--accent2); border-radius:0 8px 8px 0}
+.ev td:first-child{font-weight:600; white-space:nowrap}
+
+.note{
+  border-left:3px solid var(--fg3); padding:8px 0 8px 14px; margin:14px 0;
+  color:var(--fg3); font-size:13.5px;
+}
+.note p{margin:4px 0}
+
+/* 图元：SVG 由 scripts/svg.py 生成，配色跟主题走 */
+.fig{margin:18px 0; padding:14px 16px; background:var(--bg2);
+     border:1px solid var(--line); border-radius:10px; overflow-x:auto}
+.fig svg{display:block; width:100%; max-width:660px; height:auto}
+.fig figcaption{margin-top:10px; font-size:12.5px; color:var(--fg3); line-height:1.6}
+.fig .cn,.fig .rt{fill:var(--bg3); stroke:var(--line); stroke-width:1}
+.fig .rt{fill:color-mix(in srgb,var(--accent) 12%,var(--bg3)); stroke:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.fig .pn{fill:var(--bg3); stroke:var(--line); stroke-width:1}
+.fig .tg{fill:var(--chip); stroke:var(--line)}
+.fig .bar{fill:color-mix(in srgb,var(--accent) 55%,transparent)}
+.fig .ax{stroke:var(--fg3); stroke-width:1}
+.fig .ct{fill:var(--fg); font-family:var(--sans); font-weight:600}
+.fig .cnote{fill:var(--fg3); font-family:var(--sans)}
+.fig .ce{stroke:var(--fg3); stroke-width:1.2; opacity:.7}
+.fig .ch{fill:var(--fg3); opacity:.7}
+
+/* ---------- pieces ---------- */
+.crumb{font-size:12px; color:var(--fg3); font-family:var(--mono); letter-spacing:.04em; margin-bottom:10px}
+.meta{display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 4px}
+.pill{
+  font-size:12px; padding:2px 9px; border-radius:20px; background:var(--chip);
+  color:var(--fg2); border:1px solid var(--line); font-family:var(--mono);
+}
+.pill.a{color:var(--accent); border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.pill.b{color:var(--accent2); border-color:color-mix(in srgb,var(--accent2) 40%,transparent)}
+
+.toc{background:var(--bg2); border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:20px 0 8px}
+.toc summary{cursor:pointer; font-size:13px; color:var(--fg2); font-weight:600; letter-spacing:.05em}
+.toc ol{margin:10px 0 0; padding-left:20px; font-size:14px}
+.toc a{color:var(--fg2)}
+.toc a:hover{color:var(--accent)}
+
+.chips{display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 18px}
+.chip{
+  font-size:12.5px; padding:4px 11px; border-radius:20px; cursor:pointer;
+  background:var(--bg3); color:var(--fg2); border:1px solid var(--line); user-select:none;
+  font-family:var(--mono);
+}
+.chip:hover{color:var(--fg); border-color:var(--fg3)}
+.chip.on{background:var(--accent); color:#141414; border-color:var(--accent); font-weight:600}
+.chip .n{opacity:.55; margin-left:4px; font-size:11px}
+
+.toolbar{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:14px 0}
+.toolbar input,.toolbar select{
+  padding:7px 11px; border-radius:8px; border:1px solid var(--line);
+  background:var(--bg3); color:var(--fg); font-size:13.5px; font-family:var(--sans); outline:none;
+}
+.toolbar input{min-width:200px; flex:1}
+.toolbar input:focus,.toolbar select:focus{border-color:var(--accent2)}
+.count{font-size:12px; color:var(--fg3); font-family:var(--mono)}
+
+.grid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{
+  background:var(--bg2); border:1px solid var(--line); border-radius:10px;
+  padding:14px 16px; cursor:pointer; transition:border-color .12s, transform .12s;
+}
+.card:hover{border-color:var(--accent2)}
+.card h3{margin:0; font-size:15.5px; color:var(--fg); line-height:1.5}
+.card .en{font-size:12px; color:var(--fg3); font-family:var(--mono); margin:3px 0 8px}
+.card .df{font-size:14px; color:var(--fg2); margin:8px 0 0; line-height:1.7}
+.card.open .df{color:var(--fg)}
+.card .more{display:none; margin-top:12px; border-top:1px dashed var(--line); padding-top:10px}
+.card.open .more{display:block}
+.card .more dt{font-size:11.5px; letter-spacing:.08em; color:var(--accent); margin:10px 0 3px; font-weight:600}
+.card .more dd{margin:0; font-size:14px; color:var(--fg2); line-height:1.7}
+.card .more dd.fm{font-family:var(--mono); font-size:13px; color:var(--accent2)}
+.card .tags{display:flex; gap:5px; flex-wrap:wrap; margin-top:10px}
+.tag{font-size:11px; font-family:var(--mono); color:var(--fg3); background:var(--chip); padding:1px 7px; border-radius:5px}
+
+.hit{display:block; padding:11px 14px; border-radius:9px; border:1px solid transparent; text-decoration:none}
+.hit:hover{background:var(--bg2); border-color:var(--line); text-decoration:none}
+.hit .t{font-size:15px; color:var(--fg); font-weight:500}
+.hit .s{font-size:13px; color:var(--fg2); margin-top:4px; line-height:1.65;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.hit .k{font-size:11px; color:var(--fg3); font-family:var(--mono); letter-spacing:.08em}
+
+.empty{color:var(--fg3); font-size:14px; padding:24px 0; text-align:center}
+.pager{display:flex; justify-content:space-between; gap:12px; margin-top:48px; padding-top:20px; border-top:1px solid var(--line)}
+.pager a{font-size:13.5px; color:var(--fg2); padding:8px 14px; border:1px solid var(--line); border-radius:8px}
+.pager a:hover{border-color:var(--accent); color:var(--fg); text-decoration:none}
+
+.home h1{font-size:30px}
+.lead{color:var(--fg2); font-size:15.5px; max-width:660px}
+.stats{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:24px 0 8px}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+.stat{background:var(--bg2); border:1px solid var(--line); border-radius:10px; padding:14px}
+.stat b{display:block; font-size:24px; font-family:var(--mono); color:var(--accent); line-height:1.2}
+.stat span{font-size:12px; color:var(--fg3)}
+.entries{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:18px}
+@media(max-width:760px){.entries{grid-template-columns:1fr}}
+.entry{
+  display:block; padding:16px 18px; background:var(--bg2); border:1px solid var(--line);
+  border-radius:10px; text-decoration:none;
+}
+.entry:hover{border-color:var(--accent2); text-decoration:none}
+.entry b{color:var(--fg); font-size:15px}
+.entry span{display:block; color:var(--fg2); font-size:13.5px; margin-top:5px; line-height:1.6}
+.entry em{display:block; color:var(--accent2); font-size:11px; font-family:var(--mono); letter-spacing:.08em; margin-bottom:6px}
+
+#overlay{position:fixed; inset:0; background:rgba(0,0,0,.5); z-index:25; display:none}
+@media(max-width:860px){
+  #menu{display:block}
+  aside{position:fixed; top:0; bottom:0; left:0; z-index:28; transform:translateX(-100%);
+        transition:transform .22s ease; box-shadow:var(--shadow); padding-top:64px}
+  aside.open{transform:none}
+  #overlay.show{display:block}
+  header{padding:10px 12px; gap:8px; padding-top:max(10px,env(safe-area-inset-top))}
+  .brand{font-size:15px}
+  .brand small{display:none}
+  .search{min-width:0}
+  .search input{padding-left:12px}
+  .search .ico{display:none}
+  .wrap{padding:18px 14px calc(110px + env(safe-area-inset-bottom))}
+  h1{font-size:22px}
+  aside{width:min(86vw,340px)}
+  nav a.item{padding:10px 12px; font-size:15px}
+  nav .glabel{padding:16px 12px 6px}
+  h2{margin-top:34px}
+  .card .df,.lead,.tw{font-size:15px}
+  .tw table{font-size:13px}
+  td,th{overflow-wrap:anywhere}
+  .meta{gap:6px}
+  .pill{font-size:11.5px}
+}
+</style>
+</head>
+<body>
+<header>
+  <button class="icon" id="menu" aria-label="目录">☰</button>
+  <div class="brand">AI 交易 <b>知识库</b><small id="brandsub"></small></div>
+  <div class="search"><input id="q" type="search" placeholder="搜索概念 / 术语 / 章节正文…" autocomplete="off" spellcheck="false"></div>
+  <button class="icon" id="theme" aria-label="切换主题">◐</button>
+</header>
+
+<div class="app">
+  <aside id="side"></aside>
+  <div id="overlay"></div>
+  <main id="main"><div class="wrap" id="wrap"></div></main>
+</div>
+
+<script type="application/json" id="kb">__KB_DATA__</script>
+<script>
+"use strict";
+const KB = JSON.parse(document.getElementById("kb").textContent);
+const $ = (s, r=document) => r.querySelector(s);
+const wrap = $("#wrap"), side = $("#side"), main = $("#main"), qInput = $("#q");
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rxEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function hl(text, q){
+  const t = esc(text);
+  if(!q) return t;
+  const parts = q.trim().split(/\s+/).filter(Boolean).map(rxEsc);
+  if(!parts.length) return t;
+  return t.replace(new RegExp("(" + parts.join("|") + ")", "gi"), "<mark>$1</mark>");
+}
+function snip(text, q, span=110){
+  if(!q) return text.slice(0, span) + (text.length > span ? "…" : "");
+  const re = new RegExp(rxEsc(q.trim().split(/\s+/)[0] || ""), "i");
+  const i = text.search(re);
+  if(i < 0) return text.slice(0, span) + "…";
+  const s = Math.max(0, i - 30);
+  return (s > 0 ? "…" : "") + text.slice(s, s + span) + "…";
+}
+
+/* ---------- index ---------- */
+const chMap = new Map(KB.chapters.map(c => [c.key, c]));
+const bookOf = k => KB.books.find(b => b.key === k);
+const csByCh = new Map();
+KB.concepts.forEach(c => { const k = c.bk + ":" + c.ch; (csByCh.get(k) || csByCh.set(k, []).get(k)).push(c); });
+const lastCh = () => localStorage.getItem("kb.last") || "ch14";
+
+/* ---------- sidebar ---------- */
+function buildSide(){
+  let h = "";
+  h += `<nav class="group">
+    <a class="item" href="#/" data-k="home"><span class="num">◆</span><span class="tt">概览</span></a>
+    <a class="item" href="#/l" data-k="l"><span class="num">00</span><span class="tt">编者按 · 为什么读这本</span></a>
+    <a class="item" href="#/p" data-k="p"><span class="num">98</span><span class="tt">缺口图 · 到实盘还差什么</span></a>
+    <a class="item" href="#/r" data-k="r"><span class="num">99</span><span class="tt">硬规则 · 20 条判据</span></a>
+    <a class="item" href="#/t" data-k="t"><span class="num">¶</span><span class="tt">九条贯穿主线</span></a>
+  </nav>`;
+  for(const b of KB.books){
+    h += `<div class="bklabel"><b>${esc(b.short)}</b><span>${esc(b.tag)}</span></div>`;
+    for(const p of b.parts){
+      h += `<nav class="group"><div class="glabel">${esc(p.label)}</div>`;
+      for(const k of p.chapters){
+        const c = chMap.get(k);
+        h += `<a class="item" href="#/${c.rt}" data-k="${k}">
+          <span class="num">${c.num}</span>
+          <span class="tt">${esc(c.lbl || c.title)}</span>
+          <span class="cc">${c.nc}</span></a>`;
+      }
+      h += `</nav>`;
+    }
+  }
+  h += `<nav class="group"><div class="glabel">索引</div>
+    <a class="item" href="#/c" data-k="c"><span class="num">◫</span><span class="tt">概念卡 ${KB.meta.concepts}</span></a>
+    <a class="item" href="#/g" data-k="g"><span class="num">A–Z</span><span class="tt">术语表 ${KB.meta.terms}</span></a>
+  </nav>`;
+  side.innerHTML = h;
+}
+function markSide(key){
+  side.querySelectorAll("a.item").forEach(a => a.classList.toggle("on", a.dataset.k === key));
+}
+
+/* ---------- views ---------- */
+function vHome(){
+  const m = KB.meta;
+  markSide("home");
+  const bookCards = KB.books.map(b => {
+    const first = chMap.get(b.order[0]), last = chMap.get(b.order[b.order.length-1]);
+    const nc = b.order.reduce((s, k) => s + chMap.get(k).nc, 0);
+    const role = b.key === "harris" ? "机制层：市场为什么这样运转、谁在亏钱给你" : "工具层：怎么把策略做出来、怎么否证它";
+    return `<a class="entry" href="#/${first.rt}"><em>${esc(b.short)}</em><b>${esc(role)}</b>
+      <span>${esc(b.tag)}｜${b.order.length} 篇笔记 · ${nc} 张概念卡 · p.${first.p0}–${last.p1}</span></a>`;
+  }).join("");
+
+  wrap.innerHTML = `<div class="home">
+    <div class="crumb">MARKET MICROSTRUCTURE + QUANT PRAGMATICS</div>
+    <h1>两本书，接成一套<br>可执行的交易判据</h1>
+    <p class="lead">Harris 讲市场机制，Chan 讲怎么把策略做出来并用统计否证它。两层拆成可调用资产：
+    证据层（原文+页码）、结构层（章节/小节/概念索引）、语义层（每章"对 AI 交易系统的含义"）。
+    这个 H5 是它的阅读界面——离线单文件，无外部依赖。</p>
+    <div class="stats">
+      <div class="stat"><b>${m.books}</b><span>本书</span></div>
+      <div class="stat"><b>${m.chapters}</b><span>篇笔记</span></div>
+      <div class="stat"><b>${m.concepts}</b><span>概念卡</span></div>
+      <div class="stat"><b>${m.terms}</b><span>术语条目</span></div>
+      <div class="stat"><b>${(m.chars/10000).toFixed(1)}万</b><span>字笔记</span></div>
+    </div>
+    <h2>两本书怎么分工</h2>
+    <div class="entries">${bookCards}</div>
+    <h2>从哪里开始</h2>
+    <div class="entries">
+      <a class="entry" href="#/p"><em>GAP MAP</em><b>缺口图 · 到实盘还差什么</b>
+        <span>按"会不会直接亏钱"排序的施工顺序：P0 四项、MVS 六模块、六步施工。</span></a>
+      <a class="entry" href="#/r"><em>CHECKLIST</em><b>硬规则 · 20 条判据</b>
+        <span>每一条都能否掉一个策略或一段回测。做策略 review 时先过这一遍。</span></a>
+      <a class="entry" href="#/ck/3"><em>START HERE</em><b>Chan Ch3 回测</b>
+        <span>全书价值最高一章：绩效度量、前视偏差、数据窥探、成本进回测。</span></a>
+      <a class="entry" href="#/ch/14"><em>HARRIS</em><b>Ch14 买卖价差</b>
+        <span>机制层枢纽章：价差 = 交易成本 + 逆向选择。建议顺序 4→14→21→13→19→22。</span></a>
+    </div>
+    <h2>怎么用</h2>
+    <ul>
+      <li>顶部搜索框同时检索<b>概念卡</b>与<b>章节正文</b>，命中处高亮。</li>
+      <li>章节页有"本页目录"折叠块，按 <code>b</code> 键跳回章节顶部。</li>
+      <li>概念卡点开有「定义 / 公式 / 对 AI 系统的含义」三段，底部书别+章号可跳回原文语境。</li>
+      <li>术语表可按任意列排序；点条目 id 直达概念卡。</li>
+    </ul>
+    <p style="color:var(--fg3);font-size:13px;margin-top:28px">
+      页码均为<b>书内页码</b>（PDF 页码 = 书内页码 + 13 对 Harris，+24 对 Chan）。
+      数据源见 <code>index/</code> 与 <code>notes/</code>，改完 Markdown 后跑
+      <code>python3 scripts/build_site.py</code> 重新生成。</p>
+  </div>`;
+  main.scrollTop = 0;
+}
+
+function vPage(key){
+  const p = KB.pages[key];
+  markSide(key);
+  const CRUMB = {rules:"CHECKLIST", lens:"METHOD", themes:"THEMES", gap:"GAP MAP"};
+  wrap.innerHTML = `<div class="crumb">${CRUMB[key] || "THEMES"}</div>
+    <h1>${esc(p.title)}</h1>${p.html}`;
+  main.scrollTop = 0;
+}
+
+function vChapter(k){
+  const c = chMap.get(k);
+  if(!c) return vHome();
+  localStorage.setItem("kb.last", k);
+  markSide(k);
+  const b = bookOf(c.bk);
+  const i = b.order.indexOf(k);
+  const prev = i > 0 ? chMap.get(b.order[i - 1]) : null;
+  const next = i >= 0 && i < b.order.length - 1 ? chMap.get(b.order[i + 1]) : null;
+  wrap.innerHTML = `
+    <div class="crumb">${esc(b.short)}　·　${esc(c.part)}</div>
+    <h1>${esc(c.nt || c.title)}</h1>
+    <div class="meta">
+      <span class="pill a">p.${c.p0}–${c.p1}</span>
+      <span class="pill">${c.secs} 小节</span>
+      <span class="pill b">${c.nc} 张概念卡</span>
+    </div>
+    <details class="toc"><summary>本页目录 · ${c.secs} 节</summary><ol id="toc"></ol></details>
+    <article id="art">${c.html}</article>
+    <div class="pager">
+      <a href="${prev ? "#/" + prev.rt : "#/"}">← ${prev ? esc(prev.lbl || prev.title) : "概览"}</a>
+      <a href="${next ? "#/" + next.rt : "#/"}">${next ? esc(next.lbl || next.title) : "概览"} →</a>
+    </div>`;
+  const ol = $("#toc");
+  const hs = wrap.querySelectorAll("article h2[id], article h3[id]");
+  if(!hs.length) ol.innerHTML = "<li>（本页无分节标题）</li>";
+  hs.forEach(h => {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = "#"; a.textContent = h.textContent;
+    a.onclick = e => { e.preventDefault(); h.scrollIntoView({behavior:"smooth", block:"start"}); };
+    li.appendChild(a); ol.appendChild(li);
+  });
+  const cs = (c.key === "ck7b") ? [] : (csByCh.get(c.bk + ":" + c.n) || []);
+  if(cs.length){
+    const box = document.createElement("div");
+    box.innerHTML = `<h2>${cs.length} 张概念卡</h2><div class="chips" id="cschips"></div>`;
+    wrap.insertBefore(box, $(".pager"));
+    const chips = box.querySelector("#cschips");
+    cs.forEach(c2 => {
+      const s = document.createElement("span");
+      s.className = "chip"; s.textContent = c2.zh;
+      s.onclick = () => { location.hash = "#/c"; setTimeout(() => openConcept(c2.id), 60); };
+      chips.appendChild(s);
+    });
+  }
+  main.scrollTop = 0;
+}
+
+/* ---------- concepts ---------- */
+let cState = { q:"", tag:null, ch:null, open:new Set() };
+
+function conceptCard(c){
+  const open = cState.open.has(c.id);
+  return `<div class="card${open ? " open" : ""}" data-id="${c.id}">
+    <h3>${hl(c.zh, cState.q)}</h3>
+    <div class="en">${hl(c.en, cState.q)}</div>
+    <div class="meta" style="margin:0">
+      <span class="pill">${esc(c.bshort)} ${c.num} · p.${c.pg}</span>
+      <span class="pill">${c.tp}</span>
+    </div>
+    <p class="df">${hl(c.df, cState.q)}</p>
+    <div class="more"><dl>
+      ${c.fm ? `<dt>公式</dt><dd class="fm">${esc(c.fm)}</dd>` : ""}
+      ${c.ai ? `<dt>对 AI 系统的含义</dt><dd>${hl(c.ai, cState.q)}</dd>` : ""}
+      <dt>出处</dt><dd><a href="#/${c.rt}">→ ${esc(c.bshort)} ${c.num} · p.${c.pg}</a></dd>
+    </dl></div>
+    <div class="tags">${c.tg.map(t => `<span class="tag">#${t}</span>`).join("")}</div>
+  </div>`;
+}
+
+function vConcepts(){
+  markSide("c");
+  const q = cState.q.toLowerCase();
+  const list = KB.concepts.filter(c => {
+    if(cState.tag && !c.tg.includes(cState.tag)) return false;
+    if(cState.ch && (c.bk + ":" + c.ch) !== cState.ch) return false;
+    if(!q) return true;
+    return (c.zh + " " + c.en + " " + c.df + " " + c.fm + " " + c.ai + " " + c.tg.join(" ")).toLowerCase().includes(q);
+  });
+  wrap.innerHTML = `
+    <div class="crumb">CONCEPT CARDS · ${KB.meta.concepts}</div>
+    <h1>概念卡</h1>
+    <p class="lead" style="font-size:14.5px">每张卡 = 一个可执行的定义：术语、书内页码、定义、公式（若有）、以及它约束 AI 交易系统的什么。</p>
+    <div class="toolbar">
+      <input id="cq" placeholder="筛选术语、定义、含义…" value="${esc(cState.q)}">
+      <select id="cch"><option value="">全部章节</option>${KB.chapters.map(c => { const v = c.bk + ":" + c.n; return `<option value="${v}"${cState.ch === v ? " selected" : ""}>${esc(c.bshort)} ${c.num} ${esc(c.lbl || c.title)}</option>`; }).join("")}</select>
+      <span class="count">${list.length} 张</span>
+      <button class="icon" id="cexp" title="全部展开/收起">⇕</button>
+    </div>
+    <div class="chips" id="chips">
+      <span class="chip${cState.tag ? "" : " on"}" data-t="">全部</span>
+      ${KB.tags.map(([t, n]) => `<span class="chip${cState.tag === t ? " on" : ""}" data-t="${t}">${t}<span class="n">${n}</span></span>`).join("")}
+    </div>
+    <div class="grid" id="cgrid">${list.map(conceptCard).join("") || '<div class="empty">没有匹配的概念卡</div>'}</div>`;
+
+  const grid = $("#cgrid");
+  grid.onclick = e => {
+    const card = e.target.closest(".card"); if(!card) return;
+    if(e.target.closest("a")) return;
+    const id = card.dataset.id;
+    cState.open.has(id) ? cState.open.delete(id) : cState.open.add(id);
+    card.classList.toggle("open");
+  };
+  $("#cq").oninput = e => { cState.q = e.target.value; const v = e.target.value; vConceptsKeep("#cq", v); };
+  $("#cch").onchange = e => { cState.ch = e.target.value || null; vConcepts(); };
+  $("#chips").onclick = e => {
+    const ch = e.target.closest(".chip"); if(!ch) return;
+    cState.tag = ch.dataset.t || null; vConcepts();
+  };
+  $("#cexp").onclick = () => {
+    const all = KB.concepts.length && grid.querySelectorAll(".card").length;
+    const openNow = grid.querySelectorAll(".card.open").length;
+    grid.querySelectorAll(".card").forEach(c => {
+      if(openNow > all / 2){ cState.open.delete(c.dataset.id); c.classList.remove("open"); }
+      else { cState.open.add(c.dataset.id); c.classList.add("open"); }
+    });
+  };
+  main.scrollTop = 0;
+}
+function vConceptsKeep(sel, val){
+  const el = wrap.querySelector(sel); const pos = el.selectionStart;
+  vConcepts();
+  const n = wrap.querySelector(sel); if(n){ n.value = val; n.focus(); n.setSelectionRange(pos, pos); }
+}
+function openConcept(id){
+  cState.q = ""; cState.tag = null; cState.ch = null; cState.open.add(id);
+  vConcepts();
+  const card = wrap.querySelector(`[data-id="${id}"]`);
+  if(card){ card.classList.add("open"); card.scrollIntoView({block:"center"}); }
+}
+
+/* ---------- glossary ---------- */
+let gState = { q:"", sort:"en", dir:1 };
+function vGlossary(){
+  markSide("g");
+  const q = gState.q.toLowerCase();
+  let rows = KB.glossary.filter(r => !q || (r.en + " " + r.zh + " " + r.bk + " " + r.ids.join(" ")).toLowerCase().includes(q));
+  const key = gState.sort;
+  rows.sort((a, b) => {
+    let x = a[key], y = b[key];
+    if(key === "ch") { x = +x || 99; y = +y || 99; }
+    if(key === "bk") { x = x === "Harris 2003" ? "0" : "1"; y = y === "Harris 2003" ? "0" : "1"; }
+    return (x > y ? 1 : x < y ? -1 : 0) * gState.dir;
+  });
+  const th = (k, label) => `<th data-k="${k}" style="cursor:pointer">${label}${gState.sort === k ? (gState.dir > 0 ? " ↑" : " ↓") : ""}</th>`;
+  wrap.innerHTML = `
+    <div class="crumb">GLOSSARY · ${KB.meta.terms}</div>
+    <h1>术语表</h1>
+    <p class="lead" style="font-size:14.5px">全书固定译名，英中对照。点列头排序，点条目 id 跳到概念卡。</p>
+    <div class="toolbar"><input id="gq" placeholder="筛选英文 / 中文 / id…" value="${esc(gState.q)}"><span class="count">${rows.length} 条</span></div>
+    <div class="tw gloss"><table><thead><tr>${th("en","English")}${th("zh","中文")}${th("tp","类型")}${th("bk","书")}${th("ch","章")}${th("pg","页")}<th>条目</th></tr></thead>
+    <tbody>${rows.map(r => `<tr>
+      <td>${hl(r.en, gState.q)}</td><td>${hl(r.zh, gState.q)}</td>
+      <td style="color:var(--fg3);font-size:12.5px">${esc(r.tp)}</td>
+      <td style="color:var(--fg3);font-size:12.5px;white-space:nowrap">${esc(r.bk)}</td>
+      <td style="font-family:var(--mono);font-size:12.5px">${esc(r.ch)}</td>
+      <td style="font-family:var(--mono);font-size:12.5px;white-space:nowrap">${esc(r.pg)}</td>
+      <td>${r.ids.map(id => `<a href="#" data-cid="${esc(id)}" style="font-family:var(--mono);font-size:12px">${esc(id.split(".").pop())}</a>`).join(" ")}</td>
+    </tr>`).join("")}</tbody></table></div>`;
+  $("#gq").oninput = e => { gState.q = e.target.value; const v = e.target.value; vGlossary(); const n = $("#gq"); if(n){ n.value = v; n.focus(); } };
+  wrap.querySelectorAll("th[data-k]").forEach(h => h.onclick = () => {
+    const k = h.dataset.k;
+    if(gState.sort === k) gState.dir *= -1; else { gState.sort = k; gState.dir = 1; }
+    vGlossary();
+  });
+  wrap.querySelectorAll("[data-cid]").forEach(a => a.onclick = e => {
+    e.preventDefault(); location.hash = "#/c"; setTimeout(() => openConcept(a.dataset.cid), 60);
+  });
+  main.scrollTop = 0;
+}
+
+/* ---------- search ---------- */
+function vSearch(q){
+  markSide(null);
+  q = q.trim();
+  const ql = q.toLowerCase();
+  const cs = [], chs = [];
+  if(ql){
+    for(const c of KB.concepts){
+      const s = (c.zh + " " + c.en + " " + c.df + " " + c.fm + " " + c.ai).toLowerCase();
+      if(s.includes(ql)) cs.push(c);
+    }
+    for(const c of KB.chapters){
+      if((c.title + " " + c.text).toLowerCase().includes(ql)) chs.push(c);
+    }
+  }
+  const n1 = Math.min(cs.length, 40), n2 = Math.min(chs.length, 10);
+  wrap.innerHTML = `
+    <div class="crumb">SEARCH</div>
+    <h1 style="font-size:22px">“${esc(q)}”</h1>
+    <p class="count">概念卡 ${cs.length} · 章节 ${chs.length}</p>
+    <h2>概念卡</h2>
+    <div>${cs.slice(0, n1).map(c => `
+      <a class="hit" href="#/c" data-cid="${esc(c.id)}">
+        <div class="k">${esc(c.bshort)} ${c.num} · p.${c.pg} · ${esc(c.tp)}</div>
+        <div class="t">${hl(c.zh, q)}</div>
+        <div class="s">${hl(snip(c.df, q), q)}</div>
+      </a>`).join("") || '<div class="empty">无匹配</div>'}
+      ${cs.length > n1 ? `<div class="empty">…还有 ${cs.length - n1} 条，去 <a href="#/c">概念卡</a> 里筛</div>` : ""}</div>
+    <h2>章节正文</h2>
+    <div>${chs.slice(0, n2).map(c => `
+      <a class="hit" href="#/${c.rt}">
+        <div class="k">${esc(c.bshort)} ${c.num} · p.${c.p0}–${c.p1}</div>
+        <div class="t">${hl(c.title, q)}</div>
+        <div class="s">${hl(snip(c.text, q, 150), q)}</div>
+      </a>`).join("") || '<div class="empty">无匹配</div>'}
+      ${chs.length > n2 ? `<div class="empty">…还有 ${chs.length - n2} 章</div>` : ""}</div>`;
+  wrap.querySelectorAll("[data-cid]").forEach(a => a.onclick = e => {
+    e.preventDefault(); location.hash = "#/c"; setTimeout(() => openConcept(a.dataset.cid), 60);
+  });
+  main.scrollTop = 0;
+}
+
+/* ---------- router ---------- */
+function route(){
+  const hash = location.hash || "#/";
+  const q = qInput.value.trim();
+  if(q && hash !== "#/"){ /* 搜索优先，但保留 hash 供返回 */ }
+  const m = hash.match(/^#\/ch\/(\d+)/);
+  const mc = hash.match(/^#\/ck\/(\d+)/);
+  if(q){ vSearch(q); return; }
+  if(m) return vChapter("ch" + m[1]);
+  if(mc) return vChapter("ck" + mc[1]);
+  if(hash.startsWith("#/c")) return vConcepts();
+  if(hash.startsWith("#/g")) return vGlossary();
+  if(hash.startsWith("#/r")) return vPage("rules");
+  if(hash.startsWith("#/l")) return vPage("lens");
+  if(hash.startsWith("#/p")) return vPage("gap");
+  if(hash.startsWith("#/t")) return vPage("themes");
+  return vHome();
+}
+window.addEventListener("hashchange", () => { closeDrawer(); route(); });
+
+/* ---------- chrome ---------- */
+let t = null;
+qInput.addEventListener("input", () => {
+  clearTimeout(t);
+  t = setTimeout(() => { const q = qInput.value.trim(); q ? vSearch(q) : route(); }, 120);
+});
+qInput.addEventListener("keydown", e => { if(e.key === "Escape"){ qInput.value = ""; route(); qInput.blur(); } });
+document.addEventListener("keydown", e => {
+  if(e.key === "/" && document.activeElement !== qInput){ e.preventDefault(); qInput.focus(); }
+  if(e.key === "b" && document.activeElement !== qInput){ main.scrollTo({top:0, behavior:"smooth"}); }
+});
+function closeDrawer(){ side.classList.remove("open"); $("#overlay").classList.remove("show"); }
+$("#menu").onclick = () => { side.classList.toggle("open"); $("#overlay").classList.toggle("show"); };
+$("#overlay").onclick = closeDrawer;
+side.addEventListener("click", e => { if(e.target.closest("a")) closeDrawer(); });
+
+const themeBtn = $("#theme");
+function applyTheme(v){ document.documentElement.dataset.theme = v; localStorage.setItem("kb.theme", v); }
+themeBtn.onclick = () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+
+/* ---------- boot ---------- */
+applyTheme(localStorage.getItem("kb.theme") || "dark");
+$("#brandsub").textContent = `${KB.meta.books} 书 · ${KB.meta.chapters} 篇 · ${KB.meta.concepts} 卡`;
+buildSide();
+route();
+</script>
+</body>
+</html>

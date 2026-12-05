@@ -1,0 +1,6 @@
+# 原书逐页抽取文本（版权物，不发布）
+raw/
+# Python / macOS 杂项
+__pycache__/
+*.pyc
+.DS_Store

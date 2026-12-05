@@ -1,0 +1,18 @@
+{
+ "harris": {
+  "title": "Trading and Exchanges: Market Microstructure for Practitioners",
+  "short": "Harris 2003",
+  "author": "Larry Harris",
+  "year": 2003,
+  "page_base": 13,
+  "note": "书内页码 = PDF 页码 − 13，正文 p.3–600"
+ },
+ "chan": {
+  "title": "Quantitative Trading: How to Build Your Own Algorithmic Trading Business (2nd ed.)",
+  "short": "Chan 2021",
+  "author": "Ernest P. Chan",
+  "year": 2021,
+  "page_base": 24,
+  "note": "书内页码 = PDF 页码 − 24，正文 p.1–204"
+ }
+}

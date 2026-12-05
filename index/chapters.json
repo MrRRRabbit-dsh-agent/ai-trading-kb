@@ -1,0 +1,1821 @@
+[
+ {
+  "chapter": 1,
+  "title": "Introduction",
+  "part": null,
+  "book_page": 3,
+  "pdf_start": 16,
+  "pdf_end": 23,
+  "chars": 23934,
+  "sections": [
+   {
+    "sec": "1.1",
+    "title": "SCOPE OF THE BOOK",
+    "book_page": 3,
+    "pdf_page": 16
+   },
+   {
+    "sec": "1.2",
+    "title": "OBJECTIVES",
+    "book_page": 3,
+    "pdf_page": 16
+   },
+   {
+    "sec": "1.3",
+    "title": "INSTRUMENTS AND MARKETS",
+    "book_page": 4,
+    "pdf_page": 17
+   },
+   {
+    "sec": "1.4",
+    "title": "A BRIEF OVERVIEW OF TRADING AND EXCHANGES",
+    "book_page": 5,
+    "pdf_page": 18
+   },
+   {
+    "sec": "1.5",
+    "title": "KEY RECURRENT THEMES",
+    "book_page": 7,
+    "pdf_page": 20
+   },
+   {
+    "sec": "1.6",
+    "title": "OUTLINE OF THE BOOK",
+    "book_page": 8,
+    "pdf_page": 21
+   },
+   {
+    "sec": "1.7",
+    "title": "AN IMPORTANT DISCLAIMER",
+    "book_page": 9,
+    "pdf_page": 22
+   },
+   {
+    "sec": "1.8",
+    "title": "SUMMARY",
+    "book_page": 10,
+    "pdf_page": 23
+   }
+  ]
+ },
+ {
+  "chapter": 2,
+  "title": "Trading Stories",
+  "part": null,
+  "book_page": 11,
+  "pdf_start": 24,
+  "pdf_end": 44,
+  "chars": 63612,
+  "sections": [
+   {
+    "sec": "2.1",
+    "title": "A RETAIL TRADE IN AN NYSE-LISTED STOCK",
+    "book_page": 11,
+    "pdf_page": 24
+   },
+   {
+    "sec": "2.2",
+    "title": "A RETAIL TRADE IN A NASDAQ STOCK",
+    "book_page": 14,
+    "pdf_page": 27
+   },
+   {
+    "sec": "2.3",
+    "title": "AN INSTITUTIONAL TRADE IN A NYSE STOCK",
+    "book_page": 15,
+    "pdf_page": 28
+   },
+   {
+    "sec": "2.4",
+    "title": "AN INSTITUTIONAL TRADE IN A NASDAQ STOCK",
+    "book_page": 19,
+    "pdf_page": 32
+   },
+   {
+    "sec": "2.5",
+    "title": "A VERY LARGE BLOCK STOCK TRADE",
+    "book_page": 20,
+    "pdf_page": 33
+   },
+   {
+    "sec": "2.6",
+    "title": "SOME CASH COMMODITY AND ASSOCIATED FUTURES MARKET TRADES",
+    "book_page": 22,
+    "pdf_page": 35
+   },
+   {
+    "sec": "2.7",
+    "title": "AN OPTIONS MARKET TRADE",
+    "book_page": 26,
+    "pdf_page": 39
+   },
+   {
+    "sec": "2.8",
+    "title": "A BOND MARKET TRADE",
+    "book_page": 28,
+    "pdf_page": 41
+   },
+   {
+    "sec": "2.9",
+    "title": "A FOREIGN EXCHANGE TRADE",
+    "book_page": 29,
+    "pdf_page": 42
+   }
+  ]
+ },
+ {
+  "chapter": 3,
+  "title": "The Trading Industry",
+  "part": "I The Structure of Trading",
+  "book_page": 32,
+  "pdf_start": 45,
+  "pdf_end": 80,
+  "chars": 112021,
+  "sections": [
+   {
+    "sec": "3.1",
+    "title": "WHO ARE THE PLAYERS?",
+    "book_page": 32,
+    "pdf_page": 45
+   },
+   {
+    "sec": "3.2",
+    "title": "TRADE FACILITATORS",
+    "book_page": 34,
+    "pdf_page": 47
+   },
+   {
+    "sec": "3.3",
+    "title": "TRADING INSTRUMENTS",
+    "book_page": 38,
+    "pdf_page": 51
+   },
+   {
+    "sec": "3.4",
+    "title": "WHERE ARE THE TRADING MARKETS?",
+    "book_page": 44,
+    "pdf_page": 57
+   },
+   {
+    "sec": "3.5",
+    "title": "MARKET REGULATION",
+    "book_page": 59,
+    "pdf_page": 72
+   },
+   {
+    "sec": "3.6",
+    "title": "SUMMARY",
+    "book_page": 66,
+    "pdf_page": 79
+   },
+   {
+    "sec": "3.7",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 66,
+    "pdf_page": 79
+   },
+   {
+    "sec": "3.8",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 67,
+    "pdf_page": 80
+   }
+  ]
+ },
+ {
+  "chapter": 4,
+  "title": "Orders and Order Properties",
+  "part": null,
+  "book_page": 68,
+  "pdf_start": 81,
+  "pdf_end": 101,
+  "chars": 66451,
+  "sections": [
+   {
+    "sec": "4.1",
+    "title": "WHAT ARE ORDERS, AND WHY DO PEOPLE USE THEM?",
+    "book_page": 68,
+    "pdf_page": 81
+   },
+   {
+    "sec": "4.2",
+    "title": "SOME IMPORTANT TERMS",
+    "book_page": 69,
+    "pdf_page": 82
+   },
+   {
+    "sec": "4.3",
+    "title": "MARKET ORDERS",
+    "book_page": 71,
+    "pdf_page": 84
+   },
+   {
+    "sec": "4.4",
+    "title": "LIMIT ORDERS",
+    "book_page": 73,
+    "pdf_page": 86
+   },
+   {
+    "sec": "4.5",
+    "title": "STOP ORDERS",
+    "book_page": 78,
+    "pdf_page": 91
+   },
+   {
+    "sec": "4.6",
+    "title": "MARKET-IF-TOUCHED ORDERS",
+    "book_page": 80,
+    "pdf_page": 93
+   },
+   {
+    "sec": "4.7",
+    "title": "TICK-SENSITIVE ORDERS",
+    "book_page": 81,
+    "pdf_page": 94
+   },
+   {
+    "sec": "4.8",
+    "title": "MARKET-NOT-HELD ORDERS",
+    "book_page": 82,
+    "pdf_page": 95
+   },
+   {
+    "sec": "4.9",
+    "title": "VALIDITY AND EXPIRATION INSTRUCTIONS",
+    "book_page": 82,
+    "pdf_page": 95
+   },
+   {
+    "sec": "4.10",
+    "title": "QUANTITY INSTRUCTIONS",
+    "book_page": 83,
+    "pdf_page": 96
+   },
+   {
+    "sec": "4.11",
+    "title": "OTHER ORDER INSTRUCTIONS",
+    "book_page": 84,
+    "pdf_page": 97
+   },
+   {
+    "sec": "4.12",
+    "title": "SUMMARY",
+    "book_page": 86,
+    "pdf_page": 99
+   },
+   {
+    "sec": "4.13",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 86,
+    "pdf_page": 99
+   },
+   {
+    "sec": "4.14",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 88,
+    "pdf_page": 101
+   }
+  ]
+ },
+ {
+  "chapter": 5,
+  "title": "Market Structures",
+  "part": null,
+  "book_page": 89,
+  "pdf_start": 102,
+  "pdf_end": 124,
+  "chars": 75314,
+  "sections": [
+   {
+    "sec": "5.1",
+    "title": "OVERVIEW",
+    "book_page": 89,
+    "pdf_page": 102
+   },
+   {
+    "sec": "5.2",
+    "title": "TRADING SESSIONS",
+    "book_page": 90,
+    "pdf_page": 103
+   },
+   {
+    "sec": "5.3",
+    "title": "EXECUTION SYSTEMS",
+    "book_page": 92,
+    "pdf_page": 105
+   },
+   {
+    "sec": "5.4",
+    "title": "MARKET INFORMATION SYSTEMS",
+    "book_page": 97,
+    "pdf_page": 110
+   },
+   {
+    "sec": "5.5",
+    "title": "SUMMARY",
+    "book_page": 110,
+    "pdf_page": 123
+   },
+   {
+    "sec": "5.6",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 110,
+    "pdf_page": 123
+   },
+   {
+    "sec": "5.7",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 111,
+    "pdf_page": 124
+   }
+  ]
+ },
+ {
+  "chapter": 6,
+  "title": "Order-driven Markets",
+  "part": null,
+  "book_page": 112,
+  "pdf_start": 125,
+  "pdf_end": 151,
+  "chars": 76231,
+  "sections": [
+   {
+    "sec": "6.1",
+    "title": "ORAL AUCTIONS",
+    "book_page": 112,
+    "pdf_page": 125
+   },
+   {
+    "sec": "6.2",
+    "title": "RULE-BASED ORDER-MATCHING SYSTEMS",
+    "book_page": 116,
+    "pdf_page": 129
+   },
+   {
+    "sec": "6.3",
+    "title": "THE UNIFORM PRICING RULE AND SINGLE PRICE AUCTIONS",
+    "book_page": 120,
+    "pdf_page": 133
+   },
+   {
+    "sec": "6.4",
+    "title": "THE DISCRIMINATORY PRICING RULE AND CONTINUOUS TWO-SIDED AUCTIONS",
+    "book_page": 126,
+    "pdf_page": 139
+   },
+   {
+    "sec": "6.5",
+    "title": "THE DERIVATIVE PRICING RULE AND CROSSING NETWORKS",
+    "book_page": 132,
+    "pdf_page": 145
+   },
+   {
+    "sec": "6.6",
+    "title": "SUMMARY",
+    "book_page": 137,
+    "pdf_page": 150
+   },
+   {
+    "sec": "6.7",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 137,
+    "pdf_page": 150
+   },
+   {
+    "sec": "6.8",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 138,
+    "pdf_page": 151
+   }
+  ]
+ },
+ {
+  "chapter": 7,
+  "title": "Brokers",
+  "part": null,
+  "book_page": 139,
+  "pdf_start": 152,
+  "pdf_end": 188,
+  "chars": 120847,
+  "sections": [
+   {
+    "sec": "7.1",
+    "title": "WHAT BROKERS DO",
+    "book_page": 139,
+    "pdf_page": 152
+   },
+   {
+    "sec": "7.2",
+    "title": "THE STRUCTURE OF A BROKERAGE FIRM",
+    "book_page": 147,
+    "pdf_page": 160
+   },
+   {
+    "sec": "7.3",
+    "title": "BROKER PROFITABILITY",
+    "book_page": 150,
+    "pdf_page": 163
+   },
+   {
+    "sec": "7.4",
+    "title": "THE PRINCIPAL-AGENT PROBLEM",
+    "book_page": 159,
+    "pdf_page": 172
+   },
+   {
+    "sec": "7.5",
+    "title": "DISHONEST BROKERS",
+    "book_page": 163,
+    "pdf_page": 176
+   },
+   {
+    "sec": "7.6",
+    "title": "SUMMARY",
+    "book_page": 172,
+    "pdf_page": 185
+   },
+   {
+    "sec": "7.7",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 172,
+    "pdf_page": 185
+   },
+   {
+    "sec": "7.8",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 173,
+    "pdf_page": 186
+   }
+  ]
+ },
+ {
+  "chapter": 8,
+  "title": "Why People Trade",
+  "part": "II The Benefits of Trade",
+  "book_page": 176,
+  "pdf_start": 189,
+  "pdf_end": 214,
+  "chars": 85260,
+  "sections": [
+   {
+    "sec": "8.1",
+    "title": "UTILITARIAN TRADERS",
+    "book_page": 178,
+    "pdf_page": 191
+   },
+   {
+    "sec": "8.2",
+    "title": "PROFIT-MOTIVATED TRADERS",
+    "book_page": 194,
+    "pdf_page": 207
+   },
+   {
+    "sec": "8.3",
+    "title": "FUTILE TRADERS",
+    "book_page": 197,
+    "pdf_page": 210
+   },
+   {
+    "sec": "8.4",
+    "title": "SUMMARY",
+    "book_page": 198,
+    "pdf_page": 211
+   },
+   {
+    "sec": "8.5",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 200,
+    "pdf_page": 213
+   },
+   {
+    "sec": "8.6",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 200,
+    "pdf_page": 213
+   }
+  ]
+ },
+ {
+  "chapter": 9,
+  "title": "Good Markets",
+  "part": null,
+  "book_page": 202,
+  "pdf_start": 215,
+  "pdf_end": 234,
+  "chars": 60004,
+  "sections": [
+   {
+    "sec": "9.1",
+    "title": "WELFARE ECONOMICS",
+    "book_page": 203,
+    "pdf_page": 216
+   },
+   {
+    "sec": "9.2",
+    "title": "PRIVATE BENEFITS OF TRADING",
+    "book_page": 205,
+    "pdf_page": 218
+   },
+   {
+    "sec": "9.3",
+    "title": "PUBLIC BENEFITS OF TRADING",
+    "book_page": 206,
+    "pdf_page": 219
+   },
+   {
+    "sec": "9.4",
+    "title": "PUBLIC BENEFITS FROM INFORMATIVE PRICES",
+    "book_page": 206,
+    "pdf_page": 219
+   },
+   {
+    "sec": "9.5",
+    "title": "PUBLIC BENEFITS OF LIQUID MARKETS",
+    "book_page": 214,
+    "pdf_page": 227
+   },
+   {
+    "sec": "9.6",
+    "title": "SOME OBJECTIVES FOR EVALUATING MARKETS",
+    "book_page": 216,
+    "pdf_page": 229
+   },
+   {
+    "sec": "9.7",
+    "title": "SUMMARY",
+    "book_page": 217,
+    "pdf_page": 230
+   },
+   {
+    "sec": "9.8",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 218,
+    "pdf_page": 231
+   },
+   {
+    "sec": "9.9",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 218,
+    "pdf_page": 231
+   }
+  ]
+ },
+ {
+  "chapter": 10,
+  "title": "Informed Traders and Market Efficiency",
+  "part": "III Speculators",
+  "book_page": 222,
+  "pdf_start": 235,
+  "pdf_end": 257,
+  "chars": 80663,
+  "sections": [
+   {
+    "sec": "10.1",
+    "title": "FUNDAMENTAL VALUES",
+    "book_page": 222,
+    "pdf_page": 235
+   },
+   {
+    "sec": "10.2",
+    "title": "INFORMED TRADERS",
+    "book_page": 223,
+    "pdf_page": 236
+   },
+   {
+    "sec": "10.3",
+    "title": "INFORMED TRADERS MAKE PRICES INFORMATIVE",
+    "book_page": 224,
+    "pdf_page": 237
+   },
+   {
+    "sec": "10.4",
+    "title": "INFORMED TRADING STRATEGIES",
+    "book_page": 225,
+    "pdf_page": 238
+   },
+   {
+    "sec": "10.5",
+    "title": "STYLES OF INFORMED TRADING",
+    "book_page": 226,
+    "pdf_page": 239
+   },
+   {
+    "sec": "10.6",
+    "title": "COMPETITION, TRADING PROFITS, AND INFORMATIVE PRICES",
+    "book_page": 235,
+    "pdf_page": 248
+   },
+   {
+    "sec": "10.7",
+    "title": "SUMMARY",
+    "book_page": 243,
+    "pdf_page": 256
+   },
+   {
+    "sec": "10.8",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 243,
+    "pdf_page": 256
+   },
+   {
+    "sec": "10.9",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 244,
+    "pdf_page": 257
+   }
+  ]
+ },
+ {
+  "chapter": 11,
+  "title": "Order Anticipators",
+  "part": null,
+  "book_page": 245,
+  "pdf_start": 258,
+  "pdf_end": 271,
+  "chars": 47153,
+  "sections": [
+   {
+    "sec": "11.1",
+    "title": "FRONT RUNNERS",
+    "book_page": 245,
+    "pdf_page": 258
+   },
+   {
+    "sec": "11.2",
+    "title": "SENTIMENT-ORIENTED TECHNICAL TRADERS",
+    "book_page": 251,
+    "pdf_page": 264
+   },
+   {
+    "sec": "11.3",
+    "title": "SQUEEZERS",
+    "book_page": 254,
+    "pdf_page": 267
+   },
+   {
+    "sec": "11.4",
+    "title": "MANIPULATION OF STOP ORDERS",
+    "book_page": 256,
+    "pdf_page": 269
+   },
+   {
+    "sec": "11.5",
+    "title": "SUMMARY",
+    "book_page": 256,
+    "pdf_page": 269
+   },
+   {
+    "sec": "11.6",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 257,
+    "pdf_page": 270
+   },
+   {
+    "sec": "11.7",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 257,
+    "pdf_page": 270
+   }
+  ]
+ },
+ {
+  "chapter": 12,
+  "title": "Bluffers and Market Manipulation",
+  "part": null,
+  "book_page": 259,
+  "pdf_start": 272,
+  "pdf_end": 290,
+  "chars": 52062,
+  "sections": [
+   {
+    "sec": "12.1",
+    "title": "A LONG-SIDE BLUFF",
+    "book_page": 259,
+    "pdf_page": 272
+   },
+   {
+    "sec": "12.2",
+    "title": "THE FUNDAMENTALS OF BLUFFING",
+    "book_page": 265,
+    "pdf_page": 278
+   },
+   {
+    "sec": "12.3",
+    "title": "BLUFFERS DISCIPLINE LIQUIDITY PROVIDERS",
+    "book_page": 270,
+    "pdf_page": 283
+   },
+   {
+    "sec": "12.5",
+    "title": "dollars. The eight 500 contract sales will start at a price of 13.75 dol-",
+    "book_page": 270,
+    "pdf_page": 283
+   },
+   {
+    "sec": "12.4",
+    "title": "SUMMARY",
+    "book_page": 273,
+    "pdf_page": 286
+   },
+   {
+    "sec": "12.6",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 274,
+    "pdf_page": 287
+   }
+  ]
+ },
+ {
+  "chapter": 13,
+  "title": "Dealers",
+  "part": "IV Liquidity Suppliers",
+  "book_page": 278,
+  "pdf_start": 291,
+  "pdf_end": 309,
+  "chars": 63265,
+  "sections": [
+   {
+    "sec": "13.1",
+    "title": "WHO ARE DEALERS*",
+    "book_page": 279,
+    "pdf_page": 292
+   },
+   {
+    "sec": "13.2",
+    "title": "DEALER QUOTATIONS",
+    "book_page": 280,
+    "pdf_page": 293
+   },
+   {
+    "sec": "13.3",
+    "title": "TRADING WITH DEALERS",
+    "book_page": 281,
+    "pdf_page": 294
+   },
+   {
+    "sec": "13.4",
+    "title": "ATTRACTING ORDER FLOW",
+    "book_page": 282,
+    "pdf_page": 295
+   },
+   {
+    "sec": "13.5",
+    "title": "DEALER QUOTATION DECISIONS",
+    "book_page": 283,
+    "pdf_page": 296
+   },
+   {
+    "sec": "13.6",
+    "title": "DEALER INVENTORIES",
+    "book_page": 283,
+    "pdf_page": 296
+   },
+   {
+    "sec": "13.7",
+    "title": "INVENTORY RISK",
+    "book_page": 285,
+    "pdf_page": 298
+   },
+   {
+    "sec": "13.8",
+    "title": "DEALER RESPONSES TO ADVERSE SELECTION",
+    "book_page": 287,
+    "pdf_page": 300
+   },
+   {
+    "sec": "13.9",
+    "title": "PRICING MISTAKES DEALERS MAKE, AND HOW THEY AVOID THEM",
+    "book_page": 291,
+    "pdf_page": 304
+   },
+   {
+    "sec": "13.10",
+    "title": "WELL-INFORMED AND POORLY INFORMED DEALERS",
+    "book_page": 292,
+    "pdf_page": 305
+   },
+   {
+    "sec": "13.11",
+    "title": "DEALERS AND VALUE TRADERS",
+    "book_page": 294,
+    "pdf_page": 307
+   },
+   {
+    "sec": "13.12",
+    "title": "DEALERS AND BLUFFERS",
+    "book_page": 294,
+    "pdf_page": 307
+   },
+   {
+    "sec": "13.13",
+    "title": "SUMMARY",
+    "book_page": 294,
+    "pdf_page": 307
+   },
+   {
+    "sec": "13.14",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 295,
+    "pdf_page": 308
+   },
+   {
+    "sec": "13.15",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 295,
+    "pdf_page": 308
+   }
+  ]
+ },
+ {
+  "chapter": 14,
+  "title": "Bid-Ask Spreads",
+  "part": null,
+  "book_page": 297,
+  "pdf_start": 310,
+  "pdf_end": 334,
+  "chars": 85303,
+  "sections": [
+   {
+    "sec": "14.1",
+    "title": "DEALER BID/ASK SPREADS",
+    "book_page": 297,
+    "pdf_page": 310
+   },
+   {
+    "sec": "14.2",
+    "title": "SPREAD COMPONENTS",
+    "book_page": 298,
+    "pdf_page": 311
+   },
+   {
+    "sec": "14.3",
+    "title": "ADVERSE SELECTION AND UNINFORMED TRADERS: THE MOST IMPORTANT LESSON IN THIS BOOK FOR MOST READERS",
+    "book_page": 303,
+    "pdf_page": 316
+   },
+   {
+    "sec": "14.4",
+    "title": "EQUILIBRIUM SPREADS IN CONTINUOUS ORDER-DRIVEN AUCTION MARKETS",
+    "book_page": 303,
+    "pdf_page": 316
+   },
+   {
+    "sec": "14.5",
+    "title": "SPREADS WHEN PUBLIC TRADERS COMPETE WITH DEALERS",
+    "book_page": 310,
+    "pdf_page": 323
+   },
+   {
+    "sec": "14.6",
+    "title": "CROSS-SECTIONAL SPREAD PREDICTIONS",
+    "book_page": 311,
+    "pdf_page": 324
+   },
+   {
+    "sec": "14.7",
+    "title": "SUMMARY",
+    "book_page": 317,
+    "pdf_page": 330
+   },
+   {
+    "sec": "14.8",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 318,
+    "pdf_page": 331
+   },
+   {
+    "sec": "14.9",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 319,
+    "pdf_page": 332
+   },
+   {
+    "sec": "14.10",
+    "title": "APPENDIX: A SIMPLE GLOSTEN- MILGROM MODEL OF THE ADVERSE SELECTION SPREAD COMPONENT",
+    "book_page": 320,
+    "pdf_page": 333
+   }
+  ]
+ },
+ {
+  "chapter": 15,
+  "title": "Block Traders",
+  "part": null,
+  "book_page": 322,
+  "pdf_start": 335,
+  "pdf_end": 350,
+  "chars": 53739,
+  "sections": [
+   {
+    "sec": "15.1",
+    "title": "STATISTICAL DEFINITIONS OF BLOCK TRADES",
+    "book_page": 322,
+    "pdf_page": 335
+   },
+   {
+    "sec": "15.2",
+    "title": "BLOCK TRADING PROBLEMS",
+    "book_page": 323,
+    "pdf_page": 336
+   },
+   {
+    "sec": "15.3",
+    "title": "SUNSHINE TRADING",
+    "book_page": 327,
+    "pdf_page": 340
+   },
+   {
+    "sec": "15.4",
+    "title": "THE UPSTAIRS MARKET",
+    "book_page": 328,
+    "pdf_page": 341
+   },
+   {
+    "sec": "15.5",
+    "title": "A TELLING STATISTIC",
+    "book_page": 332,
+    "pdf_page": 345
+   },
+   {
+    "sec": "15.6",
+    "title": "THE RELATION BETWEEN BLOCK MARKETS AND REGULAR MARKETS",
+    "book_page": 333,
+    "pdf_page": 346
+   },
+   {
+    "sec": "15.7",
+    "title": "SUMMARY",
+    "book_page": 335,
+    "pdf_page": 348
+   },
+   {
+    "sec": "15.8",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 336,
+    "pdf_page": 349
+   },
+   {
+    "sec": "15.9",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 336,
+    "pdf_page": 349
+   }
+  ]
+ },
+ {
+  "chapter": 16,
+  "title": "Value Traders",
+  "part": null,
+  "book_page": 338,
+  "pdf_start": 351,
+  "pdf_end": 359,
+  "chars": 29891,
+  "sections": [
+   {
+    "sec": "16.1",
+    "title": "VALUE TRADERS SUPPLY LIQUIDITY",
+    "book_page": 338,
+    "pdf_page": 351
+   },
+   {
+    "sec": "16.2",
+    "title": "THE OUTSIDE SPREAD AND ITS DETERMINANTS",
+    "book_page": 340,
+    "pdf_page": 353
+   },
+   {
+    "sec": "16.3",
+    "title": "OUTSIDE VERSUS DEALER SPREADS",
+    "book_page": 344,
+    "pdf_page": 357
+   },
+   {
+    "sec": "16.4",
+    "title": "VALUE TRADERS AND NEWS TRADERS",
+    "book_page": 345,
+    "pdf_page": 358
+   },
+   {
+    "sec": "16.5",
+    "title": "SUMMARY",
+    "book_page": 345,
+    "pdf_page": 358
+   },
+   {
+    "sec": "16.6",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 346,
+    "pdf_page": 359
+   },
+   {
+    "sec": "16.7",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 346,
+    "pdf_page": 359
+   }
+  ]
+ },
+ {
+  "chapter": 17,
+  "title": "Arbitrageurs",
+  "part": null,
+  "book_page": 347,
+  "pdf_start": 360,
+  "pdf_end": 392,
+  "chars": 119299,
+  "sections": [
+   {
+    "sec": "17.1",
+    "title": "DEFINITIONS",
+    "book_page": 348,
+    "pdf_page": 361
+   },
+   {
+    "sec": "17.2",
+    "title": "A SIMPLE CHARACTERIZATION OF ARBITRAGE",
+    "book_page": 349,
+    "pdf_page": 362
+   },
+   {
+    "sec": "17.3",
+    "title": "TYPES OF ARBITRAGE",
+    "book_page": 350,
+    "pdf_page": 363
+   },
+   {
+    "sec": "17.4",
+    "title": "ARBITRAGE RISKS",
+    "book_page": 363,
+    "pdf_page": 376
+   },
+   {
+    "sec": "17.5",
+    "title": "THE CAUSES OF ARBITRAGE OPPORTUNITIES",
+    "book_page": 373,
+    "pdf_page": 386
+   },
+   {
+    "sec": "17.6",
+    "title": "QUANTITY CHARACTERIZATIONS OF ARBITRAGE",
+    "book_page": 375,
+    "pdf_page": 388
+   },
+   {
+    "sec": "17.7",
+    "title": "ARBITRAGEURS, DEALERS, AND BROKERS",
+    "book_page": 376,
+    "pdf_page": 389
+   },
+   {
+    "sec": "17.8",
+    "title": "COMPETITION AMONG ARBITRAGEURS AND EQUILIBRIUM ARBITRAGE SPREADS",
+    "book_page": 377,
+    "pdf_page": 390
+   },
+   {
+    "sec": "17.9",
+    "title": "SUMMARY",
+    "book_page": 378,
+    "pdf_page": 391
+   },
+   {
+    "sec": "17.10",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 379,
+    "pdf_page": 392
+   },
+   {
+    "sec": "17.11",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 379,
+    "pdf_page": 392
+   }
+  ]
+ },
+ {
+  "chapter": 18,
+  "title": "Buy-Side Traders",
+  "part": null,
+  "book_page": 380,
+  "pdf_start": 393,
+  "pdf_end": 406,
+  "chars": 42683,
+  "sections": [
+   {
+    "sec": "18.1",
+    "title": "MARKET VERSUS LIMIT ORDERS",
+    "book_page": 381,
+    "pdf_page": 394
+   },
+   {
+    "sec": "18.2",
+    "title": "THE ORDER EXPOSURE DECISION",
+    "book_page": 382,
+    "pdf_page": 395
+   },
+   {
+    "sec": "18.3",
+    "title": "THE BENEFITS OF EXPOSURE",
+    "book_page": 383,
+    "pdf_page": 396
+   },
+   {
+    "sec": "18.4",
+    "title": "THE COSTS OF EXPOSURE",
+    "book_page": 384,
+    "pdf_page": 397
+   },
+   {
+    "sec": "18.5",
+    "title": "DEFENSIVE STRATEGIES",
+    "book_page": 386,
+    "pdf_page": 399
+   },
+   {
+    "sec": "18.6",
+    "title": "HOW MARKETS HELP TRADERS CONTROL EXPOSURE COSTS",
+    "book_page": 389,
+    "pdf_page": 402
+   },
+   {
+    "sec": "18.7",
+    "title": "SUMMARY",
+    "book_page": 389,
+    "pdf_page": 402
+   },
+   {
+    "sec": "18.8",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 391,
+    "pdf_page": 404
+   },
+   {
+    "sec": "18.9",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 392,
+    "pdf_page": 405
+   }
+  ]
+ },
+ {
+  "chapter": 19,
+  "title": "Liquidity",
+  "part": "V Origins of Liquidity and Volatility",
+  "book_page": 394,
+  "pdf_start": 407,
+  "pdf_end": 422,
+  "chars": 52363,
+  "sections": [
+   {
+    "sec": "19.1",
+    "title": "THE SEARCH FOR LIQUIDITY",
+    "book_page": 395,
+    "pdf_page": 408
+   },
+   {
+    "sec": "19.2",
+    "title": "LIQUIDITY DIMENSIONS",
+    "book_page": 398,
+    "pdf_page": 411
+   },
+   {
+    "sec": "19.3",
+    "title": "THE WHO, HOW, AND WHY OF LIQUIDITY",
+    "book_page": 400,
+    "pdf_page": 413
+   },
+   {
+    "sec": "19.4",
+    "title": "AN ILLUSTRATIVE EXAMPLE",
+    "book_page": 405,
+    "pdf_page": 418
+   },
+   {
+    "sec": "19.5",
+    "title": "SUMMARY",
+    "book_page": 408,
+    "pdf_page": 421
+   },
+   {
+    "sec": "19.6",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 409,
+    "pdf_page": 422
+   },
+   {
+    "sec": "19.7",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 409,
+    "pdf_page": 422
+   }
+  ]
+ },
+ {
+  "chapter": 20,
+  "title": "Volatility",
+  "part": null,
+  "book_page": 410,
+  "pdf_start": 423,
+  "pdf_end": 432,
+  "chars": 25165,
+  "sections": [
+   {
+    "sec": "20.1",
+    "title": "FUNDAMENTAL VOLATILITY",
+    "book_page": 411,
+    "pdf_page": 424
+   },
+   {
+    "sec": "20.2",
+    "title": "TRANSITORY VOLATILITY",
+    "book_page": 413,
+    "pdf_page": 426
+   },
+   {
+    "sec": "20.3",
+    "title": "MEASURING VOLATILITY AND ITS COMPONENTS",
+    "book_page": 414,
+    "pdf_page": 427
+   },
+   {
+    "sec": "20.4",
+    "title": "SUMMARY",
+    "book_page": 416,
+    "pdf_page": 429
+   },
+   {
+    "sec": "20.5",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 416,
+    "pdf_page": 429
+   },
+   {
+    "sec": "20.6",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 417,
+    "pdf_page": 430
+   }
+  ]
+ },
+ {
+  "chapter": 21,
+  "title": "Liquidity and Transaction Cost Measurement",
+  "part": "VI Evaluation and Prediction",
+  "book_page": 420,
+  "pdf_start": 433,
+  "pdf_end": 454,
+  "chars": 69536,
+  "sections": [
+   {
+    "sec": "21.1",
+    "title": "TRANSACTION COST COMPONENTS",
+    "book_page": 421,
+    "pdf_page": 434
+   },
+   {
+    "sec": "21.2",
+    "title": "IMPLICIT TRANSACTION COST ESTIMATION METHODS",
+    "book_page": 422,
+    "pdf_page": 435
+   },
+   {
+    "sec": "21.3",
+    "title": "MEASURING TRANSACTION COSTS WITH SPECIFIED PRICE BENCHMARKS",
+    "book_page": 423,
+    "pdf_page": 436
+   },
+   {
+    "sec": "21.4",
+    "title": "PROPERTIES OF TRANSACTION COST PRICE BENCHMARK ESTIMATORS",
+    "book_page": 427,
+    "pdf_page": 440
+   },
+   {
+    "sec": "21.5",
+    "title": "MEASURING IMPLICIT TRANSACTION COSTS WITH ECONOMETRIC METHODS",
+    "book_page": 432,
+    "pdf_page": 445
+   },
+   {
+    "sec": "21.6",
+    "title": "MISSED TRADE OPPORTUNITY COSTS",
+    "book_page": 434,
+    "pdf_page": 447
+   },
+   {
+    "sec": "21.7",
+    "title": "TRANSACTION COST PREDICTION",
+    "book_page": 438,
+    "pdf_page": 451
+   },
+   {
+    "sec": "21.8",
+    "title": "CLOSING COMMENTS ON INTELLIGENT TRANSACTION COST MANAGEMENT",
+    "book_page": 439,
+    "pdf_page": 452
+   },
+   {
+    "sec": "21.9",
+    "title": "SUMMARY",
+    "book_page": 440,
+    "pdf_page": 453
+   },
+   {
+    "sec": "21.10",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 440,
+    "pdf_page": 453
+   },
+   {
+    "sec": "21.11",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 441,
+    "pdf_page": 454
+   }
+  ]
+ },
+ {
+  "chapter": 22,
+  "title": "Performance Evaluation and Prediction",
+  "part": null,
+  "book_page": 442,
+  "pdf_start": 455,
+  "pdf_end": 496,
+  "chars": 134391,
+  "sections": [
+   {
+    "sec": "22.1",
+    "title": "THE PERFORMANCE EVALUATION PROBLEM",
+    "book_page": 443,
+    "pdf_page": 456
+   },
+   {
+    "sec": "22.2",
+    "title": "PERFORMANCE EVALUATION METHODS",
+    "book_page": 445,
+    "pdf_page": 458
+   },
+   {
+    "sec": "22.3",
+    "title": "THE PERFORMANCE PREDICTION PROBLEM",
+    "book_page": 450,
+    "pdf_page": 463
+   },
+   {
+    "sec": "22.4",
+    "title": "STATISTICAL PERFORMANCE EVALUATION",
+    "book_page": 452,
+    "pdf_page": 465
+   },
+   {
+    "sec": "22.5",
+    "title": "MORE IMPORTANT PROBLEMS WITH STATISTICAL PERFORMANCE EVALUATION",
+    "book_page": 466,
+    "pdf_page": 479
+   },
+   {
+    "sec": "22.6",
+    "title": "THE SAMPLE SELECTION BIAS",
+    "book_page": 470,
+    "pdf_page": 483
+   },
+   {
+    "sec": "22.7",
+    "title": "ECONOMIC APPROACHES TO PERFORMANCE PREDICTION",
+    "book_page": 475,
+    "pdf_page": 488
+   },
+   {
+    "sec": "22.8",
+    "title": "SUMMARY",
+    "book_page": 476,
+    "pdf_page": 489
+   },
+   {
+    "sec": "22.9",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 480,
+    "pdf_page": 493
+   },
+   {
+    "sec": "22.10",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 480,
+    "pdf_page": 493
+   }
+  ]
+ },
+ {
+  "chapter": 23,
+  "title": "Index and Portfolio Markets",
+  "part": "VII Market Structures (book prints VIII)",
+  "book_page": 484,
+  "pdf_start": 497,
+  "pdf_end": 506,
+  "chars": 31642,
+  "sections": [
+   {
+    "sec": "23.1",
+    "title": "PRICE INDEXES",
+    "book_page": 484,
+    "pdf_page": 497
+   },
+   {
+    "sec": "23.2",
+    "title": "INDEX FUNDS",
+    "book_page": 486,
+    "pdf_page": 499
+   },
+   {
+    "sec": "23.3",
+    "title": "THE ARGUMENT FOR INDEXATION",
+    "book_page": 487,
+    "pdf_page": 500
+   },
+   {
+    "sec": "23.4",
+    "title": "LIQUIDITY AND PRICE FORMATION IN INDEX MARKETS",
+    "book_page": 489,
+    "pdf_page": 502
+   },
+   {
+    "sec": "23.5",
+    "title": "INDEX PRODUCTS",
+    "book_page": 491,
+    "pdf_page": 504
+   },
+   {
+    "sec": "23.6",
+    "title": "SUMMAKY",
+    "book_page": 492,
+    "pdf_page": 505
+   },
+   {
+    "sec": "23.7",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 492,
+    "pdf_page": 505
+   },
+   {
+    "sec": "23.8",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 493,
+    "pdf_page": 506
+   }
+  ]
+ },
+ {
+  "chapter": 24,
+  "title": "Specialists",
+  "part": null,
+  "book_page": 494,
+  "pdf_start": 507,
+  "pdf_end": 526,
+  "chars": 66428,
+  "sections": [
+   {
+    "sec": "24.1",
+    "title": "OVERVIEW",
+    "book_page": 495,
+    "pdf_page": 508
+   },
+   {
+    "sec": "24.2",
+    "title": "SPECIALISTS AS DEALERS",
+    "book_page": 496,
+    "pdf_page": 509
+   },
+   {
+    "sec": "24.3",
+    "title": "SPECIALISTS AS BROKERS",
+    "book_page": 500,
+    "pdf_page": 513
+   },
+   {
+    "sec": "24.4",
+    "title": "SPECIALISTS AS AUCTIONEERS AND EXCHANGE OFFICIALS",
+    "book_page": 501,
+    "pdf_page": 514
+   },
+   {
+    "sec": "24.5",
+    "title": "SPECIALIST PRIVILEGES",
+    "book_page": 501,
+    "pdf_page": 514
+   },
+   {
+    "sec": "24.6",
+    "title": "WHO ASSIGNS SPECIALISTS?",
+    "book_page": 509,
+    "pdf_page": 522
+   },
+   {
+    "sec": "24.7",
+    "title": "REGULATORY ISSUES AND PERSPECTIVES",
+    "book_page": 510,
+    "pdf_page": 523
+   },
+   {
+    "sec": "24.8",
+    "title": "SUMMARY",
+    "book_page": 511,
+    "pdf_page": 524
+   },
+   {
+    "sec": "24.9",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 512,
+    "pdf_page": 525
+   },
+   {
+    "sec": "24.10",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 512,
+    "pdf_page": 525
+   }
+  ]
+ },
+ {
+  "chapter": 25,
+  "title": "Internalization Preferencing and Crossing",
+  "part": null,
+  "book_page": 514,
+  "pdf_start": 527,
+  "pdf_end": 536,
+  "chars": 35481,
+  "sections": [
+   {
+    "sec": "25.1",
+    "title": "BEST EXECUTION PRACTICES",
+    "book_page": 514,
+    "pdf_page": 527
+   },
+   {
+    "sec": "25.2",
+    "title": "THE ECONOMICS OF BEST EXECUTION",
+    "book_page": 516,
+    "pdf_page": 529
+   },
+   {
+    "sec": "25.3",
+    "title": "ANTICOMPETITIVE ASPECTS OF INTERNALIZATION AND PREFERENCING",
+    "book_page": 520,
+    "pdf_page": 533
+   },
+   {
+    "sec": "25.4",
+    "title": "INTERNAL ORDER CROSSING",
+    "book_page": 520,
+    "pdf_page": 533
+   },
+   {
+    "sec": "25.5",
+    "title": "SUMMARY",
+    "book_page": 521,
+    "pdf_page": 534
+   },
+   {
+    "sec": "25.6",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 522,
+    "pdf_page": 535
+   },
+   {
+    "sec": "25.7",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 523,
+    "pdf_page": 536
+   }
+  ]
+ },
+ {
+  "chapter": 26,
+  "title": "Competition Within and Among Markets",
+  "part": null,
+  "book_page": 524,
+  "pdf_start": 537,
+  "pdf_end": 555,
+  "chars": 66058,
+  "sections": [
+   {
+    "sec": "26.1",
+    "title": "TRADING SYSTEMS AND TECHNOLOGY",
+    "book_page": 524,
+    "pdf_page": 537
+   },
+   {
+    "sec": "26.2",
+    "title": "MARKET CONSOLIDATION",
+    "book_page": 526,
+    "pdf_page": 539
+   },
+   {
+    "sec": "26.3",
+    "title": "MARKET FRAGMENTATION",
+    "book_page": 530,
+    "pdf_page": 543
+   },
+   {
+    "sec": "26.4",
+    "title": "MARKET SEGMENTATION: HOW FRAGMENTED MARKETS CONSOLIDATE",
+    "book_page": 533,
+    "pdf_page": 546
+   },
+   {
+    "sec": "26.5",
+    "title": "EXTERNALITIES IN THE COMPETITION AMONG MARKET CENTERS",
+    "book_page": 535,
+    "pdf_page": 548
+   },
+   {
+    "sec": "26.6",
+    "title": "CONSOLIDATION OF MARKETPLACES",
+    "book_page": 538,
+    "pdf_page": 551
+   },
+   {
+    "sec": "26.7",
+    "title": "SUMMARY",
+    "book_page": 539,
+    "pdf_page": 552
+   },
+   {
+    "sec": "26.8",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 540,
+    "pdf_page": 553
+   },
+   {
+    "sec": "26.9",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 541,
+    "pdf_page": 554
+   }
+  ]
+ },
+ {
+  "chapter": 27,
+  "title": "Floor Versus Automated Trading Systems",
+  "part": null,
+  "book_page": 543,
+  "pdf_start": 556,
+  "pdf_end": 567,
+  "chars": 37785,
+  "sections": [
+   {
+    "sec": "27.1",
+    "title": "FAIRNESS",
+    "book_page": 544,
+    "pdf_page": 557
+   },
+   {
+    "sec": "27.2",
+    "title": "THE CONVENIENCE OF DISTRIBUTED ACCESS",
+    "book_page": 546,
+    "pdf_page": 559
+   },
+   {
+    "sec": "27.3",
+    "title": "SYSTEM CAPACITY",
+    "book_page": 547,
+    "pdf_page": 560
+   },
+   {
+    "sec": "27.4",
+    "title": "NEGOTIATION SPEED",
+    "book_page": 547,
+    "pdf_page": 560
+   },
+   {
+    "sec": "27.5",
+    "title": "EXCHANGE OF INFORMATION ON TRADING FLOORS",
+    "book_page": 548,
+    "pdf_page": 561
+   },
+   {
+    "sec": "27.6",
+    "title": "MARKET DATA REPORTING",
+    "book_page": 549,
+    "pdf_page": 562
+   },
+   {
+    "sec": "27.8",
+    "title": "SUMMARY",
+    "book_page": 552,
+    "pdf_page": 565
+   },
+   {
+    "sec": "27.9",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 553,
+    "pdf_page": 566
+   },
+   {
+    "sec": "27.10",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 553,
+    "pdf_page": 566
+   }
+  ]
+ },
+ {
+  "chapter": 28,
+  "title": "Bubbles Crashes and Circuit Breakers",
+  "part": null,
+  "book_page": 555,
+  "pdf_start": 568,
+  "pdf_end": 596,
+  "chars": 92115,
+  "sections": [
+   {
+    "sec": "28.1",
+    "title": "BUBBLES AND CRASHES",
+    "book_page": 556,
+    "pdf_page": 569
+   },
+   {
+    "sec": "28.2",
+    "title": "SOME BUBBLE AND CRASH EXAMPLES",
+    "book_page": 558,
+    "pdf_page": 571
+   },
+   {
+    "sec": "28.3",
+    "title": "REGULATORY RESPONSES TO EXTREME VOLATILITY",
+    "book_page": 572,
+    "pdf_page": 585
+   },
+   {
+    "sec": "28.4",
+    "title": "THE POLITICS OF REGULATORY INTERVENTION",
+    "book_page": 578,
+    "pdf_page": 591
+   },
+   {
+    "sec": "28.5",
+    "title": "SUMMARY",
+    "book_page": 581,
+    "pdf_page": 594
+   },
+   {
+    "sec": "28.6",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 582,
+    "pdf_page": 595
+   },
+   {
+    "sec": "28.7",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 582,
+    "pdf_page": 595
+   }
+  ]
+ },
+ {
+  "chapter": 29,
+  "title": "Insider Trading",
+  "part": "VIII Regulation",
+  "book_page": 584,
+  "pdf_start": 597,
+  "pdf_end": 613,
+  "chars": 52374,
+  "sections": [
+   {
+    "sec": "29.1",
+    "title": "INSIDE INFORMATION AND INSIDER TRADING",
+    "book_page": 584,
+    "pdf_page": 597
+   },
+   {
+    "sec": "29.2",
+    "title": "PRACTICAL JUDICIAL ISSUES",
+    "book_page": 588,
+    "pdf_page": 601
+   },
+   {
+    "sec": "29.3",
+    "title": "THE DEBATE OVER INSIDER TRADING",
+    "book_page": 591,
+    "pdf_page": 604
+   },
+   {
+    "sec": "29.4",
+    "title": "SUMMARY",
+    "book_page": 597,
+    "pdf_page": 610
+   },
+   {
+    "sec": "29.5",
+    "title": "SOME POINTS TO REMEMBER",
+    "book_page": 598,
+    "pdf_page": 611
+   },
+   {
+    "sec": "29.6",
+    "title": "QUESTIONS FOR THOUGHT",
+    "book_page": 598,
+    "pdf_page": 611
+   }
+  ]
+ }
+]

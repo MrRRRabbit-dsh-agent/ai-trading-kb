@@ -1,0 +1,297 @@
+[
+ {
+  "book": "chan",
+  "chapter": 2,
+  "code": "ch02",
+  "title": "Fishing for Ideas",
+  "part": "Part I 工具箱",
+  "book_page": [
+   11,
+   32
+  ],
+  "sections": [
+   {
+    "no": "2.1",
+    "title": "选一个适合你的策略",
+    "page": 14
+   },
+   {
+    "no": "2.2",
+    "title": "合理策略的品味与陷阱",
+    "page": 20
+   },
+   {
+    "no": "2.2.1",
+    "title": "相对基准、收益是否稳定",
+    "page": 20
+   },
+   {
+    "no": "2.2.2",
+    "title": "回撤有多深、多长",
+    "page": 23
+   },
+   {
+    "no": "2.2.3",
+    "title": "交易成本会吃掉多少",
+    "page": 24
+   },
+   {
+    "no": "2.2.4",
+    "title": "数据有存活偏差吗",
+    "page": 26
+   },
+   {
+    "no": "2.2.5",
+    "title": "策略逐年表现变化",
+    "page": 27
+   },
+   {
+    "no": "2.2.6",
+    "title": "有数据窥探偏差吗",
+    "page": 28
+   },
+   {
+    "no": "2.2.7",
+    "title": "是否在机构雷达之下",
+    "page": 30
+   },
+   {
+    "no": "2.3",
+    "title": "本章小结",
+    "page": 30
+   }
+  ]
+ },
+ {
+  "book": "chan",
+  "chapter": 3,
+  "code": "ch03",
+  "title": "Backtesting",
+  "part": "Part I 工具箱",
+  "book_page": [
+   33,
+   80
+  ],
+  "sections": [
+   {
+    "no": "3.1",
+    "title": "常见回测平台",
+    "page": 34
+   },
+   {
+    "no": "3.2",
+    "title": "找到并使用历史数据库",
+    "page": 40
+   },
+   {
+    "no": "3.2.1",
+    "title": "拆分与分红调整",
+    "page": 41
+   },
+   {
+    "no": "3.2.2",
+    "title": "存活偏差",
+    "page": 44
+   },
+   {
+    "no": "3.2.3",
+    "title": "高低价数据的使用",
+    "page": 46
+   },
+   {
+    "no": "3.3",
+    "title": "绩效度量",
+    "page": 47
+   },
+   {
+    "no": "3.4",
+    "title": "常见回测陷阱",
+    "page": 57
+   },
+   {
+    "no": "3.4.1",
+    "title": "前视偏差",
+    "page": 58
+   },
+   {
+    "no": "3.4.2",
+    "title": "数据窥探偏差",
+    "page": 59
+   },
+   {
+    "no": "3.4.3",
+    "title": "交易成本",
+    "page": 72
+   },
+   {
+    "no": "3.5",
+    "title": "策略精炼",
+    "page": 77
+   },
+   {
+    "no": "3.6",
+    "title": "本章小结",
+    "page": 78
+   }
+  ]
+ },
+ {
+  "book": "chan",
+  "chapter": 5,
+  "code": "ch05",
+  "title": "Execution Systems",
+  "part": "Part II 系统与主题",
+  "book_page": [
+   93,
+   108
+  ],
+  "sections": [
+   {
+    "no": "5.1",
+    "title": "自动交易系统能替你做什么",
+    "page": 93
+   },
+   {
+    "no": "5.2",
+    "title": "半自动系统",
+    "page": 95
+   },
+   {
+    "no": "5.3",
+    "title": "全自动系统",
+    "page": 98
+   },
+   {
+    "no": "5.4",
+    "title": "最小化交易成本",
+    "page": 101
+   },
+   {
+    "no": "5.5",
+    "title": "用纸面交易检验系统",
+    "page": 103
+   },
+   {
+    "no": "5.6",
+    "title": "实盘为何偏离预期",
+    "page": 104
+   },
+   {
+    "no": "5.7",
+    "title": "本章小结",
+    "page": 107
+   }
+  ]
+ },
+ {
+  "book": "chan",
+  "chapter": 6,
+  "code": "ch06",
+  "title": "Money and Risk Management",
+  "part": "Part II 系统与主题",
+  "book_page": [
+   109,
+   132
+  ],
+  "sections": [
+   {
+    "no": "6.1",
+    "title": "最优资本分配与杠杆",
+    "page": 109
+   },
+   {
+    "no": "6.2",
+    "title": "风险管理",
+    "page": 120
+   },
+   {
+    "no": "6.3",
+    "title": "模型风险",
+    "page": 124
+   },
+   {
+    "no": "6.4",
+    "title": "软件风险",
+    "page": 125
+   },
+   {
+    "no": "6.5",
+    "title": "自然灾害风险",
+    "page": 125
+   },
+   {
+    "no": "6.6",
+    "title": "心理准备",
+    "page": 125
+   },
+   {
+    "no": "6.7",
+    "title": "本章小结",
+    "page": 130
+   },
+   {
+    "no": "6.8",
+    "title": "附录：高斯分布下 Kelly 公式的推导",
+    "page": 131
+   }
+  ]
+ },
+ {
+  "book": "chan",
+  "chapter": 7,
+  "code": "ch07",
+  "title": "Special Topics in Quantitative Trading",
+  "part": "Part II 系统与主题",
+  "book_page": [
+   133,
+   192
+  ],
+  "sections": [
+   {
+    "no": "7.1",
+    "title": "均值回归 vs 动量",
+    "page": 134
+   },
+   {
+    "no": "7.2",
+    "title": "制度变迁与条件参数优化",
+    "page": 137
+   },
+   {
+    "no": "7.3",
+    "title": "平稳性与协整",
+    "page": 147
+   },
+   {
+    "no": "7.4",
+    "title": "因子模型",
+    "page": 160
+   },
+   {
+    "no": "7.5",
+    "title": "你的退出策略",
+    "page": 169
+   },
+   {
+    "no": "7.6",
+    "title": "季节性策略",
+    "page": 174
+   },
+   {
+    "no": "7.7",
+    "title": "高频交易策略",
+    "page": 186
+   },
+   {
+    "no": "7.8",
+    "title": "高杠杆组合 vs 高 beta 组合",
+    "page": 188
+   },
+   {
+    "no": "7.9",
+    "title": "本章小结",
+    "page": 190
+   }
+  ]
+ }
+]
